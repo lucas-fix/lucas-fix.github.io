@@ -37,11 +37,11 @@ Grade: 1.4<br><br>
 
 <h2>Invited Talks</h2>
 
-<b>Jul. 2026 (upcoming)</b><br>
-<em>The 15th AIMS Conference</em>, Special Session 124 "Mathematical methods for heterogeneous media", National and Kapodistrian University of Athens (Greece)<br>
+<b>Sep. 2026 (upcoming)</b><br>
+<em>DMV Annual Meeting 2026</em>, Minisymposium "Partial Differential Equations with multiple scales", Universität Konstanz (Germany)<br>
 
-<b>Mar. 2026 </b><br>
-<em>GAMM Annual Meeting 2026</em>, Applied Analysis Section, University of Stuttgart (Germany)<br>
+<b>Jul. 2026</b><br>
+<em>The 15th AIMS Conference</em>, Special Session 124 "Mathematical methods for heterogeneous media", National and Kapodistrian University of Athens (Greece)<br>
 
 <b>Oct. 2024</b><br>
 Technical University of Darmstadt (Germany), Oberseminar Analysis<br>
@@ -51,9 +51,21 @@ Technical University Dortmund (Germany), Oberseminar Angewandte Analysis<br>
 University of Augsburg (Germany), Oberseminar Mathematische Modellierung und partielle Differentialgleichungen<br><br>
 
 
+<h2>Contributed Talks</h2>
+
+<b>Oct. 2026 (upcoming)</b><br>
+<em>GAMM Activity Group Workshop "Analysis of Partial Differential Equations and Calculus of Variations"</em>, University of Augsburg (Germany)<br>
+
+<b>Mar. 2026</b><br>
+<em>GAMM Annual Meeting 2026</em>, Applied Analysis Section, University of Stuttgart (Germany)<br>
+
+<b>Oct. 2024</b><br>
+Technical University of Darmstadt (Germany), Oberseminar Analysis<br><br>
+
+
 <h2>Poster Presentations</h2>
 
-<b>Mar. 2026 </b><br>
+<b>Mar. 2026</b><br>
 Spring School <em>Horizons in nonlinear PDEs</em>, Ulm University (Germany)<br>
 
 <b>Jun. 2025</b><br>
@@ -68,13 +80,19 @@ Secondment to Rockfield in Swansea and Aberystwyth University (United Kingdom), 
 
 <h2>Attended Conferences, Schools & Workshops</h2>
 
-<b>Jul. 2026 (upcoming)</b><br>
+<b>Oct. 2026 (upcoming)</b><br>
+<em>GAMM Activity Group Workshop "Analysis of Partial Differential Equations and Calculus of Variations"</em>, University of Augsburg (Germany)<br>
+
+<b>Sep. 2026 (upcoming)</b><br>
+<em>DMV Annual Meeting 2026</em>, Universität Konstanz (Germany)<br>
+
+<b>Jul. 2026</b><br>
 <em>The 15th AIMS Conference</em>, National and Kapodistrian University of Athens (Greece)<br>
 
-<b>Mar. 2026 </b><br>
+<b>Mar. 2026</b><br>
 <em>GAMM Annual Meeting 2026</em>, University of Stuttgart (Germany)<br>
 
-<b>Mar. 2026 </b><br>
+<b>Mar. 2026</b><br>
 Spring School <em>Horizons in nonlinear PDEs</em>, Ulm University (Germany)<br>
 
 <b>Sep. 2025</b><br>
