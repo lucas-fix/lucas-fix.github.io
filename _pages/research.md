@@ -48,8 +48,9 @@ nav_order: 3
 <body>
 
 <h3 class="section-title">About my research</h3>
-I'm mainly interested in <em>applied analysis</em>, with an emphasis on <em>partial differential equations </em> and the <em>calculus of variations</em>. My current research focuses on analytical homogenisation in (thin) domains with time-dependent microstructure, with an emphasis on deriving effective transmission conditions. Extensions of two-scale convergence and unfolding techniques to evolving geometries provide a rigorous framework for upscaling microscopic, time-dependent models to macroscopic limit problems.
-In my master's thesis I examined elliptic regularity properties of the Laplace operator equipped with Robin boundary conditions on domains with an exterior cusp. An analysis in classical Sobolev spaces presents significant challenges due to the irregularity of the domain under consideration, which motivates the introduction of weighted Sobolev spaces and their functional analytic study.
+My current research focuses on rigorous, analytical homogenisation in domains with time-dependent microstructure.
+This includes different aspects like combined homogenisation and dimension reduction for reactive--diffusive problems, yielding effective transmission conditions; fluid-structure interaction models; and uniform Korn inequalities with variable, oscillating coefficients. Extensions of two-scale convergence and unfolding techniques to evolving geometries provide a rigorous framework for upscaling microscopic, time-dependent models to macroscopic limit problems.
+In my master's thesis I examined elliptic regularity properties of the Laplace operator equipped with Robin boundary conditions on domains with an exterior cusp in the framework of weighted Sobolev spaces.
 
 
 <div>
