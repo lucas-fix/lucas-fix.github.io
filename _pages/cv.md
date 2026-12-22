@@ -32,7 +32,7 @@ Grade: 1.4</div></div>
 <section class="block">
 <h2>Invited Talks</h2>
 <div class="block-body">
-<div class="entry"><div class="entry-date">Feb. 2027 (upcoming)</div><div class="entry-text">HSM Junior Research Retreat <em><a href="https://math-events.uni-bonn.de/event/1373/" target="_blank" rel="noopener">Multiscale phenomena in the calculus of variations</a></em>, Koblenz (Germany)</div></div>
+<div class="entry"><div class="entry-date">Feb. 2027 (upcoming)</div><div class="entry-text">HSM Junior Research Retreat <em>Multiscale phenomena in the calculus of variations</em>, Koblenz (Germany)</div></div>
 <div class="entry"><div class="entry-date">Sep. 2026</div><div class="entry-text"><em>DMV Annual Meeting 2026</em>, Minisymposium "Partial Differential Equations with multiple scales", University of Konstanz (Germany)</div></div>
 <div class="entry"><div class="entry-date">Jul. 2026</div><div class="entry-text"><em>The 15th AIMS Conference</em>, Special Session 124 "Mathematical methods for heterogeneous media", National and Kapodistrian University of Athens (Greece)</div></div>
 <div class="entry"><div class="entry-date">Oct. 2024</div><div class="entry-text">Technical University of Darmstadt (Germany), Oberseminar Analysis</div></div>

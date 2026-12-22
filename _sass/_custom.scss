@@ -19,6 +19,8 @@ html[data-theme="dark"] {
   --global-text-color-light: #a3abb8;
   --global-divider-color: #3a4150;
 }
+/* graue Uebersetzungen im Dunkelmodus besser lesbar */
+html[data-theme="dark"] .text-muted { color: var(--global-text-color-light) !important; }
 
 /* ===== 3. Grundschrift und Titel ===== */
 body {
