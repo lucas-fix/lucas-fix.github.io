@@ -54,19 +54,38 @@ In my master's thesis I examined elliptic regularity properties of the Laplace o
 
 
 <div>
-    <h3 class="section-title">Preprints</h3>
-    <div style="margin-top: 1em;">
-    <strong>2025</strong>
+  <h3 class="section-title">Publications in Peer-Reviewed Journals</h3>
+  <div style="margin-top: 1em;">
+    <strong>2027</strong>
     <ul style="list-style: none; padding-left: 0;">
-    <li>
-    <div>Lucas M. Fix, Gianna Götzmann, Malte A. Peter, Jan-F. Pietschmann</div>
-    <div><em>Effective transmission through an interface with evolving microstructure</em>,
-    <a href="https://arxiv.org/abs/2512.11489">arXiv:2512.11489</a></div>
-  </li>
-</ul>
-
+      <li>
+        <div>Lucas M. Fix, Gianna Götzmann, Malte A. Peter, Jan-F. Pietschmann</div>
+        <div><em>Effective transmission for reactive–diffusive–advective transport through a layer with evolving microstructure</em></div>
+        <div>Nonlinear Differential Equations and Applications NoDEA 34, 8 (2027)</div>
+        <div>
+          <a href="https://doi.org/10.1007/s00030-026-01274-4">https://doi.org/10.1007/s00030-026-01274-4</a> (open access) |
+          <a href="https://arxiv.org/abs/2512.11489">arXiv:2512.11489</a> (preprint)
+        </div>
+      </li>
+    </ul>
   </div>
 </div>
+
+<!-- Preprints: bei Bedarf wieder einblenden
+<div>
+  <h3 class="section-title">Preprints</h3>
+  <div style="margin-top: 1em;">
+    <strong>JAHR</strong>
+    <ul style="list-style: none; padding-left: 0;">
+      <li>
+        <div>AUTOREN</div>
+        <div><em>TITEL</em>,
+        <a href="https://arxiv.org/abs/NUMMER">arXiv:NUMMER</a></div>
+      </li>
+    </ul>
+  </div>
+</div>
+-->
 
 <div>
     <h3 class="section-title">Theses</h3>
