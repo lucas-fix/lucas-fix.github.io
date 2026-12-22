@@ -1,50 +1,163 @@
-/* ===== Teaching: collapsible list inside one card ===== */
+/* ==========================================================================
+   Eigenes Design der Website. Alles Gestalterische steht in dieser Datei.
+   Schnellzugriff: Farben -> Abschnitt 2, Schriftgroessen -> Abschnitt 3
+   ========================================================================== */
 
-.teaching-group.card { overflow: hidden; }
+/* ===== 1. Schriften (liegen lokal in assets/fonts) ===== */
+@font-face { font-family: "Source Serif 4"; src: url("../fonts/source-serif-4-latin-wght-normal.woff2") format("woff2"); font-weight: 200 900; font-display: swap; }
+@font-face { font-family: "Source Sans 3"; src: url("../fonts/source-sans-3-latin-wght-normal.woff2") format("woff2"); font-weight: 200 900; font-display: swap; }
+@font-face { font-family: "Source Sans 3"; font-style: italic; src: url("../fonts/source-sans-3-latin-wght-italic.woff2") format("woff2"); font-weight: 200 900; font-display: swap; }
 
-/* hide default details marker */
-.teaching-semester > summary { list-style: none; }
-.teaching-semester > summary::-webkit-details-marker { display: none; }
-.teaching-semester > summary::marker { content: ""; }
-
-/* no extra gaps */
-.teaching-semester { margin: 0; }
-
-/* summary row */
-.teaching-summary {
-  display: block;
-  width: 100%;
-  cursor: pointer;
-  user-select: none;
-  text-align: left;
+/* ===== 2. Farben: hell / dunkel ===== */
+:root {
+  --global-text-color: #1b2230;
+  --global-text-color-light: #5a6474;
+  --global-divider-color: #d9dee6;
+}
+html[data-theme="dark"] {
+  --global-text-color: #e4e7ec;
+  --global-text-color-light: #a3abb8;
+  --global-divider-color: #3a4150;
 }
 
-/* term: NOT bold, a bit larger (matches your “calm” look) */
-.teaching-term {
-  font-weight: 400;
-  font-size: 1.25rem;
-  line-height: 1.2;
-  margin: 0;
-}
-
-/* separators between rows */
-.teaching-group .teaching-semester + .teaching-semester > summary {
-  border-top: 1px solid rgba(0,0,0,.08);
-}
-
-/* separator between summary and opened body */
-.teaching-body {
-  border-top: 1px solid rgba(0,0,0,.08);
-}
-
-/* --- make room for the fixed footer (height set via JS) --- */
-:root { --footer-height: 64px; } /* fallback */
-
+/* ===== 3. Grundschrift und Titel ===== */
 body {
-  padding-bottom: calc(var(--footer-height) + env(safe-area-inset-bottom, 0px));
+  font-family: "Source Sans 3", sans-serif;
+  font-weight: 400;
+  font-size: 1.09rem;
+  line-height: 1.6;
+  color: var(--global-text-color);
+  padding-bottom: 0;
+}
+h1, h2, .navbar-brand, .pub-title { font-family: "Source Serif 4", serif; }
+.post-title {
+  font-size: 2.5rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  .font-weight-bold { font-weight: 600 !important; }
+}
+.post-header {
+  margin-bottom: 2.2rem;
+  .desc, .post-description { margin-bottom: 0; color: var(--global-text-color-light); font-size: 1.2rem; }
 }
 
-footer.fixed-bottom {
-  padding-bottom: env(safe-area-inset-bottom, 0px);
+/* ===== 4. Kopf- und Fusszeile ===== */
+.container { max-width: 1040px !important; }
+.navbar { border-bottom: 0 !important; box-shadow: none !important; opacity: 1; }
+#navbar .container { border-bottom: 1px solid var(--global-divider-color); padding-bottom: 0.6rem; }
+.navbar .navbar-brand {
+  font-weight: 600 !important;
+  .font-weight-bold { font-weight: 600 !important; }
+}
+.navbar.navbar-light .navbar-nav .nav-item .nav-link { font-weight: 400; }
+.navbar.navbar-light .navbar-nav .nav-item.active > .nav-link { font-weight: 600; }
+footer.sticky-bottom {
+  padding: 1.5rem 0;
+  font-size: 0.85rem;
+  color: var(--global-text-color-light);
+  .container { text-align: left; }
 }
 
+/* ===== 5. Abschnitte (CV, Research, Teaching): Titel links, Inhalt rechts ===== */
+.block {
+  display: grid;
+  grid-template-columns: 12.5rem minmax(0, 1fr);
+  column-gap: 2rem;
+  border-top: 1px solid var(--global-divider-color);
+  padding: 1.6rem 0 1.8rem;
+  h2 { font-size: 1.25rem; font-weight: 600; line-height: 1.3; margin: 0; color: var(--global-theme-color); }
+}
+.block-body > p:last-child { margin-bottom: 0; }
+.lead-link { margin-bottom: 2rem; }
+
+/* ===== 6. Einzelner Eintrag: Datum links, Text rechts ===== */
+.entry {
+  display: grid;
+  grid-template-columns: 10.4rem minmax(0, 1fr);
+  column-gap: 1.2rem;
+  padding-bottom: 0.95rem;
+  &:last-child { padding-bottom: 0; }
+}
+.entry-date { color: var(--global-text-color-light); font-size: 0.98rem; padding-top: 0.08rem; }
+.entry-text p {
+  margin-bottom: 0.4rem;
+  &:last-child { margin-bottom: 0; }
+}
+
+/* ===== 7. Publikationen ===== */
+.pub-title { font-weight: 600; font-size: 1.12rem; line-height: 1.4; }
+.pub-links {
+  margin-top: 0.45rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  a {
+    border: 1px solid var(--global-divider-color);
+    border-radius: 4px;
+    padding: 0.1rem 0.6rem;
+    font-size: 0.9rem;
+    &:hover { border-color: var(--global-theme-color); text-decoration: none; }
+  }
+}
+
+/* ===== 8. Startseite ===== */
+.home-grid {
+  display: grid;
+  grid-template-columns: 15rem minmax(0, 1fr);
+  column-gap: 3.5rem;
+  align-items: start;
+  padding-top: 1rem;
+}
+.home-side {
+  .profile { float: none !important; width: 100%; margin: 0; }
+  .profile img { border-radius: 4px !important; box-shadow: none !important; }
+  .profile .more-info {
+    font-family: inherit;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-top: 0.8rem;
+    p { display: block; }
+  }
+  .social { margin-top: 1.2rem; text-align: left; }
+  .contact-icons {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    font-size: 1.05rem;
+    a { color: var(--global-text-color); display: flex; align-items: center; gap: 0.6rem; }
+    a:hover { color: var(--global-theme-color); text-decoration: none; }
+    a::after { content: attr(title); }
+    a[title="email"]::after { content: "Email"; }
+    i { width: 1.2rem; text-align: center; }
+  }
+}
+.home-main {
+  .post-header { margin-bottom: 1.6rem; }
+  p { font-size: 1.15rem; }
+}
+.latest {
+  margin-top: 2.4rem;
+  border-top: 1px solid var(--global-divider-color);
+  padding-top: 1.4rem;
+  h2 { font-size: 1.25rem; font-weight: 600; color: var(--global-theme-color); margin-bottom: 0.8rem; }
+}
+
+/* ===== 9. Kleine Bildschirme ===== */
+@media (max-width: 767px) {
+  .post-title { font-size: 2rem; }
+  .block, .home-grid { grid-template-columns: 1fr; row-gap: 0.9rem; }
+  .home-grid { row-gap: 1.8rem; }
+  .home-side {
+    display: grid;
+    grid-template-columns: 8.5rem 1fr;
+    column-gap: 1.2rem;
+    .profile { display: contents; }
+    .profile .more-info { margin-top: 0; }
+    .social { grid-column: 1 / -1; }
+    .contact-icons { flex-direction: row; flex-wrap: wrap; gap: 1rem; }
+  }
+}
+@media (max-width: 640px) {
+  .entry { grid-template-columns: 1fr; }
+  .entry-date { font-size: 0.95rem; }
+}
