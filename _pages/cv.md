@@ -66,18 +66,9 @@ Grade: 1.4</div></div>
 </section>
 
 <section class="block">
-<h2>Attended Conferences, Schools & Workshops</h2>
+<h2>Further Conferences, Schools & Workshops</h2>
 <div class="block-body">
-<div class="entry"><div class="entry-date">Mar. 2027 (upcoming)</div><div class="entry-text"><em>Joint Annual Meeting of GAMM & DMV 2027</em>, Ulm University (Germany)</div></div>
-<div class="entry"><div class="entry-date">Feb. 2027 (upcoming)</div><div class="entry-text">HSM Junior Research Retreat <em><a href="https://math-events.uni-bonn.de/event/1373/" target="_blank" rel="noopener">Multiscale phenomena in the calculus of variations</a></em>, Koblenz (Germany)</div></div>
-<div class="entry"><div class="entry-date">Feb. 2027 (upcoming)</div><div class="entry-text">Conference <em>Mathematics of Interfaces, Complex Structures, and Singular Limits</em>, Friedrich-Alexander-Universität Erlangen-Nürnberg (Germany)</div></div>
-<div class="entry"><div class="entry-date">Oct. 2026</div><div class="entry-text"><em>GAMM Activity Group Workshop "Analysis of Partial Differential Equations and Calculus of Variations"</em>, University of Augsburg (Germany)</div></div>
-<div class="entry"><div class="entry-date">Sep. 2026</div><div class="entry-text"><em>DMV Annual Meeting 2026</em>, University of Konstanz (Germany)</div></div>
-<div class="entry"><div class="entry-date">Jul. 2026</div><div class="entry-text"><em>The 15th AIMS Conference</em>, National and Kapodistrian University of Athens (Greece)</div></div>
-<div class="entry"><div class="entry-date">Mar. 2026</div><div class="entry-text"><em>GAMM Annual Meeting 2026</em>, University of Stuttgart (Germany)</div></div>
-<div class="entry"><div class="entry-date">Mar. 2026</div><div class="entry-text">Spring School <em>Horizons in nonlinear PDEs</em>, Ulm University (Germany)</div></div>
 <div class="entry"><div class="entry-date">Sep. 2025</div><div class="entry-text"><em>1st GAMM Activity Group Workshop "Analysis of Partial Differential Equations and Calculus of Variations"</em>, Dresden University of Technology (Germany)</div></div>
-<div class="entry"><div class="entry-date">Jun. 2025</div><div class="entry-text">Summer School <em>Mathematical Analysis and Applications</em>, Lake Como School of Advanced Studies (Italy)</div></div>
 <div class="entry"><div class="entry-date">Apr. 2025</div><div class="entry-text"><em>GAMM Annual Meeting 2025</em>, Poznan University of Technology (Poland)</div></div>
 <div class="entry"><div class="entry-date">Mar. 2025</div><div class="entry-text"><em>Aachen–Erlangen–Regensburg Young Mathematicians Meeting: From Theory to Applications</em>, University of Regensburg (Germany)</div></div>
 <div class="entry"><div class="entry-date">Nov. 2024</div><div class="entry-text"><em>Workshop on Fluid Flow and Reactive Transport in Porous Media</em>, KU Eichstätt-Ingolstadt (Germany)</div></div>
